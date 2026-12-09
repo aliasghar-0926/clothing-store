@@ -13,7 +13,7 @@ StyleLoom is a fully responsive and interactive frontend for a modern clothing s
 - **Modern UI/UX:** Clean and intuitive interface built with Vanilla HTML, CSS, and JS.
 
 ## 🛠️ Tech Stack
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript
+- **Frontend:** HTML5, Tailwind CSS, Vanilla JavaScript
 - **Deployment:** [Netlify]
 
 ## 💻 How to Run Locally
